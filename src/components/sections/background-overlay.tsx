@@ -17,42 +17,42 @@ const AnimatedBackground = () => {
 
       <div className="fixed inset-0 pointer-events-none overflow-hidden opacity-15">
           <Image
-            src="https://i.imgur.com/aNjykxT.png"
+            src="https://i.imgur.com/Yx24FsO.png"
             alt=""
             width={100}
             height={100}
             className="absolute top-20 left-10 w-17 h-17 object-contain animate-float-gentle delay-1000"
           />
           <Image
-            src="https://i.imgur.com/5d8uVg2.png"
+            src="https://i.imgur.com/39TIsyj.png"
             alt=""
             width={160}
             height={160}
             className="absolute top-32 right-10 w-20 h-20 object-contain animate-float-gentle"
           />
           <Image
-            src="https://i.imgur.com/Flelmeo.png"
+            src="https://i.imgur.com/kcFFG3m.png"
             alt=""
             width={160}
             height={160}
             className="absolute top-1/3 left-20 w-20 h-20 object-contain animate-float-gentle"
           />
           <Image
-            src="https://i.imgur.com/UGJ9Wiv.png"
+            src="https://i.imgur.com/xDrzF7H.png"
             alt=""
             width={160}
             height={160}
             className="absolute top-1/1 right-24 w-20 h-20 object-contain animate-float-gentle"
           />
           <Image
-            src="https://i.imgur.com/Nz1kx6F.png"
+            src="https://i.imgur.com/Lz5jSdQ.png"
             alt=""
             width={160}
             height={160}
             className="absolute bottom-40 left-16 w-20 h-20 object-contain animate-float-gentle"
           />
           <Image
-            src="https://i.imgur.com/0O34XS9.png"
+            src="https://i.imgur.com/Lo82pzk.png"
             alt=""
             width={80}
             height={80}
